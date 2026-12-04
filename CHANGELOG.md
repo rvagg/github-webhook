@@ -1,3 +1,12 @@
+## [3.1.1](https://github.com/rvagg/github-webhook/compare/v3.1.0...v3.1.1) (2026-12-04)
+
+### Trivial Changes
+
+* **deps-dev:** bump cross-spawn from 7.0.6 to 7.1.2 ([#106](https://github.com/rvagg/github-webhook/issues/106)) ([a2ab7a7](https://github.com/rvagg/github-webhook/commit/a2ab7a70fc68f9b1c8292b6b0c3bbe8c73a1d1a3))
+* **deps:** bump the github-actions-minor-patch group across 1 directory with 3 updates ([#102](https://github.com/rvagg/github-webhook/issues/102)) ([7219e1c](https://github.com/rvagg/github-webhook/commit/7219e1c6f8082ba61b7af7284fd57816148893a3))
+* **deps:** bump the npm-minor-patch group with 3 updates ([#103](https://github.com/rvagg/github-webhook/issues/103)) ([2156797](https://github.com/rvagg/github-webhook/commit/2156797d88d77f4c714ed9043e8668ec5cff4d76))
+* **no-release:** don't release for devDep and Actions bumps ([#101](https://github.com/rvagg/github-webhook/issues/101)) ([dd626e3](https://github.com/rvagg/github-webhook/commit/dd626e335591fe95d6e361518a1d817b730a065d))
+
 ## [3.1.0](https://github.com/rvagg/github-webhook/compare/v3.0.52...v3.1.0) (2026-11-27)
 
 ### Features
